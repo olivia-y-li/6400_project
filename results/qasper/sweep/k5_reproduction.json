@@ -1,0 +1,27 @@
+{
+  "n_questions": 500,
+  "mismatches": {
+    "bm25": {
+      "ranking": 0,
+      "metrics": 0
+    },
+    "dense": {
+      "ranking": 0,
+      "metrics": 0
+    },
+    "hybrid": {
+      "ranking": 0,
+      "metrics": 0
+    },
+    "hybrid_rerank": {
+      "ranking": 1,
+      "metrics": 0
+    },
+    "hybrid_rerank_decomp": {
+      "ranking": 1,
+      "metrics": 0
+    }
+  },
+  "reranker_backend": "ONNX Runtime 1.32.0 CPU",
+  "decomposition": "replayed resolved subquestions from decomp_eval.json"
+}
