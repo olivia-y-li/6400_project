@@ -1,3 +1,7 @@
+# SUPERSEDED: this was the original HotpotQA loader from the initial commit and is not used.
+# Sampling is now done by src/rag/sampling.py (sample_questions, seed 6400) and
+# datasets are loaded in src/rag/build.py. Kept only for project history.
+
 
 #load hotpotqa distractor validation split
 #randomly select 500 eval questions and 50 seperate development questions
