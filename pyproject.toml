@@ -11,6 +11,7 @@ dependencies = ["datasets"]
 [project.optional-dependencies]
 dev = ["pytest"]
 llm = ["anthropic"]
+plot = ["matplotlib>=3.6"]
 retrieval = ["numpy", "rank_bm25", "sentence-transformers"]
 
 [tool.setuptools.packages.find]
